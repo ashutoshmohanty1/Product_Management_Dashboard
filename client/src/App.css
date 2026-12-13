@@ -1,0 +1,510 @@
+
+/* =========================================
+   PRODUCT MANAGEMENT DASHBOARD
+   Modern Professional + Gold Accent
+========================================= */
+
+:root {
+  --bg-main: #0C0C0B;
+  --bg-card: #151512;
+  --bg-input: #10100E;
+  --bg-hover: #201E18;
+
+  --gold: #D6AD55;
+  --gold-light: #E8C779;
+  --gold-dark: #92702F;
+
+  --text-primary: #F0EBDD;
+  --text-secondary: #AAA391;
+  --text-muted: #777264;
+
+  --border: #302B20;
+  --border-light: #413827;
+
+  --danger: #D66F65;
+  --danger-bg: #291715;
+
+  --radius: 10px;
+  --transition: 0.25s ease;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.container {
+  width: 100%;
+  max-width: 1500px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 42px 48px;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.page-header {
+  margin-bottom: 32px;
+}
+
+.page-header h1 {
+  color: var(--text-primary);
+  font-size: 29px;
+  font-weight: 650;
+  letter-spacing: -0.8px;
+}
+
+.page-header p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-top: 9px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   SEARCH SECTION
+========================================= */
+
+.search-section {
+  margin-bottom: 26px;
+}
+
+.search-section input {
+  width: 100%;
+  height: 49px;
+  padding: 0 17px;
+
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  color: var(--text-primary);
+  font-size: 14px;
+
+  outline: none;
+  transition: var(--transition);
+}
+
+.search-section input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-section input:focus {
+  border-color: var(--gold-dark);
+  box-shadow: 0 0 0 3px rgba(214, 173, 85, 0.08);
+}
+
+/* =========================================
+   FORM SECTION
+========================================= */
+
+.form-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  padding: 29px;
+  margin-bottom: 30px;
+
+  transition: border-color var(--transition);
+}
+
+.form-section h2 {
+  color: var(--text-primary);
+  font-size: 19px;
+  font-weight: 600;
+
+  margin-bottom: 26px;
+}
+
+/* Form Grid */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Form Group */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Input Fields */
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+
+  padding: 13px 15px;
+
+  color: var(--text-primary);
+  font-size: 13px;
+
+  outline: none;
+  transition: var(--transition);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--gold-dark);
+  box-shadow: 0 0 0 3px rgba(214, 173, 85, 0.07);
+}
+
+.form-group input:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+/* Description */
+
+.description-group {
+  margin-top: 22px;
+}
+
+/* =========================================
+   FORM BUTTONS
+========================================= */
+
+.form-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.primary-btn,
+.cancel-btn {
+  border: none;
+  border-radius: 8px;
+
+  padding: 12px 24px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+/* Primary Gold Button */
+
+.primary-btn {
+  background: var(--gold);
+  color: #17130A;
+}
+
+.primary-btn:hover {
+  background: var(--gold-light);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 18px rgba(214, 173, 85, 0.13);
+}
+
+.primary-btn:active {
+  transform: translateY(0);
+}
+
+/* Cancel Button */
+
+.cancel-btn {
+  background: #242118;
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+}
+
+.cancel-btn:hover {
+  background: #302B20;
+  border-color: var(--gold-dark);
+}
+
+/* =========================================
+   PRODUCT TABLE SECTION
+========================================= */
+
+.table-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  padding: 29px;
+}
+
+/* Table Header */
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 23px;
+}
+
+.table-header h2 {
+  color: var(--text-primary);
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.table-header span {
+  color: var(--gold);
+  background: rgba(214, 173, 85, 0.09);
+
+  border: 1px solid rgba(214, 173, 85, 0.17);
+  border-radius: 20px;
+
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Table Wrapper */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+/* Table */
+
+table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+/* Table Heading */
+
+thead {
+  background: #211F18;
+}
+
+th {
+  color: var(--gold-light);
+
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+
+  padding: 16px 15px;
+  white-space: nowrap;
+
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* Table Body */
+
+td {
+  color: #C9C2B2;
+
+  font-size: 13px;
+  line-height: 1.6;
+
+  padding: 16px 15px;
+
+  border-bottom: 1px solid #29271F;
+  vertical-align: middle;
+}
+
+tbody tr {
+  transition: background var(--transition);
+}
+
+tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.update-btn,
+.delete-btn {
+  border: 1px solid transparent;
+  border-radius: 6px;
+
+  padding: 8px 13px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+/* Update */
+
+.update-btn {
+  background: rgba(214, 173, 85, 0.12);
+  border-color: rgba(214, 173, 85, 0.2);
+  color: var(--gold-light);
+}
+
+.update-btn:hover {
+  background: rgba(214, 173, 85, 0.22);
+  border-color: var(--gold);
+}
+
+/* Delete */
+
+.delete-btn {
+  background: var(--danger-bg);
+  border-color: #49241F;
+  color: var(--danger);
+}
+
+.delete-btn:hover {
+  background: #3A1B17;
+  border-color: var(--danger);
+}
+
+/* =========================================
+   EMPTY TABLE MESSAGE
+========================================= */
+
+.empty-message {
+  text-align: center;
+  padding: 42px 15px;
+
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.table-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 10px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-dark);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .container {
+    padding: 32px 25px;
+  }
+
+  .form-section,
+  .table-section {
+    padding: 23px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 15px;
+  }
+
+  .page-header h1 {
+    font-size: 23px;
+  }
+
+  .page-header p {
+    font-size: 13px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .form-section,
+  .table-section {
+    padding: 18px;
+  }
+
+  .form-section h2,
+  .table-header h2 {
+    font-size: 17px;
+  }
+
+  .table-header span {
+    font-size: 11px;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primary-btn,
+  .cancel-btn {
+    width: 100%;
+  }
+
+  .search-section input {
+    height: 46px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .container {
+    padding: 20px 12px;
+  }
+
+  .page-header h1 {
+    font-size: 20px;
+  }
+
+  .form-section,
+  .table-section {
+    padding: 15px;
+  }
+}
